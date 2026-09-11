@@ -1,8 +1,8 @@
 # Portafolio de Ciberseguridad Ofensiva y Análisis de Malware
 
-Portafolio profesional de Alexis. Evidencia de capacidades en red team, reverse engineering y análisis de malware, alineada con la ruta de estudio.
+Evidencia de capacidades en red team, reverse engineering y análisis de malware.
 
-> **Estado:** en construcción. Cada carpeta se llena conforme avanza la ruta. Los labs se hacen solo en infraestructura propia o plataformas autorizadas (HTB, THM, GOAD, PortSwigger).
+> **Estado:** en construcción. Cada carpeta se llena conforme avanza la ruta de estudio. Los labs se hacen solo en infraestructura propia o plataformas autorizadas (HTB, THM, GOAD, PortSwigger).
 
 ## Estructura
 
@@ -56,21 +56,6 @@ Máximo 3 líneas: qué era el objetivo y cómo se resolvió.
 - Enlaces a writeups ajenos, papers, docs oficiales
 ```
 
-## Perfil sugerido de GitHub
-
-Pega esto en tu perfil (Settings → Profile) para que un reclutador entienda quién eres en diez segundos:
-
-```text
-Alexis | Ciberseguridad ofensiva y análisis de malware
-Estudiante de red team, reverse engineering y DFIR.
-Labs: HackTheBox · TryHackMe · PortSwigger · GOAD
-En ruta hacia OSCP / GREM.
-Contacto: [tu email o LinkedIn]
-```
-
-Topics recomendados para el repo: `cybersecurity`, `offensive-security`, `malware-analysis`, `reverse-engineering`, `yara`, `volatility`, `active-directory`, `pentesting`.
-
 ## Contacto
 
 - GitHub: [AlexisZ31](https://github.com/AlexisZ31)
-- Ruta de estudio: Notion (enlace privado)
