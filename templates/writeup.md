@@ -22,7 +22,7 @@ Máximo 3 líneas: qué era el objetivo y cómo se resolvió.
 - Movimiento lateral o escalada, si aplica
 
 ## Detección y remediación
-- Cómo se habría detectado (Sigma, YARA, logs)
+- Cómo se habría detectado (Sigma, YARA-X, logs)
 - Cómo se mitiga
 
 ## Lecciones aprendidas
