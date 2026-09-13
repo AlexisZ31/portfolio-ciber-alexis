@@ -1,32 +1,33 @@
 # [Nombre del lab / muestra]
 
-**Plataforma:** HackTheBox / TryHackMe / GOAD / muestra propia
-**Dificultad:** Fácil / Medio / Difícil / Insane
-**Fecha:** YYYY-MM-DD
-**Vía:** Ofensiva / Malware / Forense
+**Plataforma:** HackTheBox / TryHackMe / GOAD / PortSwigger / muestra propia  
+**Dificultad:** Fácil / Medio / Difícil / Insane  
+**Fecha:** YYYY-MM-DD  
+**Vía:** Ofensiva / Malware / Forense (complemento de la ruta AI)  
+**Bloque relacionado:** N1.2 / N7 / otro
 
 ## Resumen
 Máximo 3 líneas: qué era el objetivo y cómo se resolvió.
 
 ## Reconocimiento
-- Herramientas: nmap, enum4linux, BloodHound...
-- Hallazgos clave (IPs, puertos, usuarios, hashes)
+- Herramientas
+- Hallazgos clave (IPs, puertos, usuarios, hashes) — sin secretos reales
 
 ## Explotación / Análisis
-- Vulnerabilidad o técnica usada (CVE, TTPs de MITRE ATT&CK)
-- Pasos reproducibles, con comandos
-- Capturas o evidencia (sin secretos reales)
+- Vulnerabilidad o técnica (CVE, ATT&CK)
+- Pasos reproducibles
+- Evidencia sanitizada
 
 ## Post-explotación / Impacto
-- Qué se obtuvo (shell, credenciales, persistencia)
+- Qué se obtuvo
 - Movimiento lateral o escalada, si aplica
 
 ## Detección y remediación
-- Cómo se habría detectado (Sigma, YARA-X, logs)
+- Cómo se habría detectado (Sigma, YARA, logs)
 - Cómo se mitiga
 
 ## Lecciones aprendidas
-- 2-3 puntos técnicos que te llevaste
+- 2-3 puntos técnicos
 
 ## Referencias
-- Enlaces a writeups ajenos, papers, docs oficiales
+- Docs oficiales, papers, writeups ajenos
