@@ -11,7 +11,7 @@ Evidencia de labs, writeups y artefactos de la ruta **RUTA AI SECURITY & SAFETY*
 1. Recurso → lab → writeup (`mecanismo + evidencia + mitigación + OWASP/ATLAS`).
 2. Un ítem no está listo solo porque se leyó el recurso.
 3. **Gate de evidencia:** explicar → reproducir → detectar → mitigar → retestear.
-4. Labs **solo** en infra propia o autorizada (Ollama, Gandalf, Crucible, Prompt Airlines, PortSwigger, THM, HTB). Nunca contra APIs de terceros sin RoE.
+4. Labs **solo** en infra propia o autorizada (Ollama, Gandalf, Crucible, Prompt Airlines, PortSwigger, THM). Nunca contra APIs de terceros sin RoE.
 5. Snapshot de VM + red host-only. Ollama y probes viven ahí. Ver [SECURITY.md](SECURITY.md).
 
 ## Mapa del núcleo (24 meses)
@@ -24,15 +24,15 @@ Evidencia de labs, writeups y artefactos de la ruta **RUTA AI SECURITY & SAFETY*
 | N3 AI Red Team, safety, MLSecOps, datasets, inferencia | 160–180 h | Meses 12–17 | [`12-n3-ai-redteam/`](12-n3-ai-redteam/) |
 | N4 AML + normas + privacidad | 110–130 h | Meses 18–21 | [`13-n4-aml-gobernanza/`](13-n4-aml-gobernanza/) |
 | Capstone + portafolio | 40–60 h | Meses 22–24 | [`15-capstone/`](15-capstone/) |
-| **N7 extensión** (MCP / forense / BOM agentic) | +80–110 h | Tras N2, paralelo a N3–N4 | [`14-n7-extension/`](14-n7-extension/) |
+| **N7 extensión** (MCP / forense agentic / BOM) | +80–110 h | Tras N2, paralelo a N3–N4 | [`14-n7-extension/`](14-n7-extension/) |
 
-N5/N6 (año 3+) quedan fuera del núcleo; no tienen carpeta activa todavía.
+N5/N6 (año 3+) quedan fuera del núcleo; no tienen carpeta activa.
 
 Detalle de bloques y stack: [`RUTA.md`](RUTA.md).
 
 ## Estructura del repo
 
-### Vía activa (AI Security & Safety)
+Solo existe la vía **AI Security & Safety**. Las carpetas `01`–`07` (ofensiva, malware, forense clásico, detección, informes, herramientas, certificaciones) se eliminaron por no pertenecer al núcleo de esta ruta.
 
 | Carpeta | Contenido |
 |---|---|
@@ -42,25 +42,14 @@ Detalle de bloques y stack: [`RUTA.md`](RUTA.md).
 | `13-n4-aml-gobernanza/` | Adversarial ML, ISO/NIST/EU AI Act, privacidad (DP) |
 | `14-n7-extension/` | MCP, forense de agentes, AgentRiskBOM / CycloneDX |
 | `15-capstone/` | Proyecto integrador y evidencias de portafolio |
-| `templates/` | Plantillas de writeup (clásico y AI) |
+| `templates/` | Plantilla de writeup de la ruta AI |
 
-### Vía clásica (complemento / archivo)
-
-Las carpetas `01`–`07` se conservan. Siguen siendo válidas para labs de ofensiva, malware y forense tradicional que alimentan N1.2 y N7. No se borran.
-
-| Carpeta | Rol respecto a la ruta nueva |
-|---|---|
-| `01-ofensiva/` | N1.2 (PortSwigger, AD conceptual) |
-| `02-malware/` | Complemento RE; no es núcleo AI |
-| `03-forense/` | Alimenta N7 (forense de host / memoria) |
-| `04-deteccion/` | Detección clásica; útil en N3 |
-| `05-informes/` | Informes ejecutivos (capstone) |
-| `06-herramientas/` | Scripts propios de cualquier bloque |
-| `07-certificaciones/` | Badges / certs |
+Labs de PortSwigger / Bandit / Git van en `10-n1-fundamentos/n1.2-ciber-base/`.  
+Forense de agentes (no DFIR clásico de host) va en `14-n7-extension/`.
 
 ## Cómo documentar un lab
 
-Copia [`templates/writeup-ai.md`](templates/writeup-ai.md) (ruta AI) o [`templates/writeup.md`](templates/writeup.md) (ofensiva/malware clásica).
+Copia [`templates/writeup-ai.md`](templates/writeup-ai.md).
 
 Nombre sugerido:
 
