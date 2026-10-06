@@ -1,22 +1,24 @@
-# Capstone + portafolio
+# Capstone — Proyecto integrador
 
 **Tiempo:** 40–60 h · Meses 22–24.
 
 ## Objetivo
 
-Un sistema LLM o agente **propio**, evaluable:
+Un sistema LLM/agente propio, con amenaza modelada, tests de red team, mitigaciones, BOM y writeup ejecutivo + técnico.
 
-1. Modelo de amenaza (OWASP GenAI + Agentic + ATLAS).
-2. Suite de red team (garak / Promptfoo / PyRIT) con baseline.
-3. Mitigaciones (guardrails + sandbox + least privilege de tools).
-4. Retest y riesgo residual.
-5. BOM (CycloneDX) y nota de gobernanza (RMF / EU AI Act hipotético).
-6. Informe ejecutivo + técnico en `05-informes/`.
+## Rúbrica
 
-## Pendiente
+- [ ] Amenaza modelada (STRIDE + ATLAS)
+- [ ] Evidencia de labs (gate de evidencia completo)
+- [ ] Retest de mitigaciones
+- [ ] Protocolo de evaluación (N3.0) aplicado
+- [ ] Una página GOVERN/MAP (AI RMF)
 
-- [ ] Alcance y RoE del proyecto
-- [ ] Repositorio o subcarpeta del prototipo (sin secretos ni pesos)
-- [ ] Writeup maestro con gate de evidencia completo
-- [ ] Informe ejecutivo (2–4 páginas)
-- [ ] Informe técnico
+## Pendiente (esqueleto)
+
+- [ ] Sistema LLM/agente propio desplegado en VM aislada
+- [ ] Amenaza modelada documentada
+- [ ] Al menos 3 writeups con gate completo
+- [ ] BOM (CycloneDX) del sistema
+- [ ] Writeup ejecutivo (1 página) + técnico
+- [ ] Ficha GOVERN/MAP de una página

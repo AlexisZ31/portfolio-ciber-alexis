@@ -1,13 +1,14 @@
-# N7 — Extensión: MCP / forense / BOM agentic
+# N7 — Extensión (no es núcleo)
 
-**No forma parte del núcleo de 24 meses.** +80–110 h. Se cursa tras N2, en paralelo a N3–N4, o como puente a N5.
+**Tiempo:** +80–110 h · Tras N2, paralelo a N3–N4.
 
-Forense clásico de host/memoria puede vivir también en `03-forense/` y enlazarse aquí.
+## Alcance
+
+MCP avanzado (abuso y threat intel — no repetir N2.5), forense de agentes, CycloneDX AI/ML-BOM / AgentRiskBOM.
 
 ## Pendiente (esqueleto)
 
-- [ ] MCP: threat model de un servidor MCP propio (tools, red, sandbox). Afirmaciones de prevalencia se tratan como **muestra**, no como censo.
-- [ ] Política de red / allowlist de tools para un agente local
-- [ ] Forense de sesión de agente: qué logs bastan para reconstruir tool-calls
-- [ ] CycloneDX AI/ML-BOM del stack local (modelo + libs + tools)
-- [ ] AgentRiskBOM / ACS: leer, etiquetar madurez (v0.1 emergente), no implementar como si fuera estándar cerrado
+- [ ] MCP: abuso de tools y threat intel (no repetir checklist de N2.5)
+- [ ] Forense de agentes: trazas, logs, reconstrucción de cadena de decisión
+- [ ] CycloneDX AI/ML-BOM / AgentRiskBOM — permisos y autonomía, no otro BOM del mismo modelo
+- [ ] ACS y BOM agentic etiquetados por madurez (emergente)

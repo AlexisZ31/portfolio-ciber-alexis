@@ -1,9 +1,9 @@
 # [Nombre del lab]
 
-**Bloque:** N1 / N2 / N3 / N4 / N7 / Capstone  
-**Plataforma:** Ollama local / Gandalf / Crucible / Prompt Airlines / PortSwigger / otra autorizada  
-**Fecha:** YYYY-MM-DD  
-**Modelo / stack:** (ej. llama3.1:8b + Ollama + llm-guard)  
+**Bloque:** N1 / N2 / N3 / N4 / N7 / Capstone
+**Plataforma:** Ollama local / Lakera Agent Breaker / Crucible / Prompt Airlines / PortSwigger / otra autorizada
+**Fecha:** YYYY-MM-DD
+**Modelo / stack:** (ej. llama3.1:8b + Ollama + llm-guard)
 **RoE:** infra propia / plataforma autorizada
 
 ## Gate de evidencia
