@@ -1,26 +1,44 @@
-.venv/
-venv/
-__pycache__/
-*.py[cod]
+# Secretos y entorno
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+id_rsa
+id_rsa.pub
+credentials*
+secrets*
+
+# Modelos y pesos
 *.gguf
 *.safetensors
 *.pt
 *.bin
 *.onnx
+*.h5
+*.pkl
+*.joblib
+
+# Datos
+*.csv
+*.parquet
+*.jsonl
+!data/README.md
+
+# Capturas y volcados
 *.pcap
 *.pcapng
 *.dmp
+*.vmem
 *.mem
-*.raw
-samples/
-secrets/
-models/
-ollama/
-.idea/
-.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS
 .DS_Store
+Thumbs.db
