@@ -1,29 +1,28 @@
-# Reglas de seguridad del repositorio
+# SECURITY
 
-## Alcance autorizado
+## Alcance
 
-Labs únicamente en:
+Este repositorio documenta una ruta de aprendizaje de AI Security & Safety.
+No contiene exploits, payloads ofensivos ni material que sirva como receta
+contra terceros.
 
-- VMs propias (snapshot + red host-only).
-- Plataformas con autorización explícita: TryHackMe, HackTheBox, PortSwigger Academy, OverTheWire, Gandalf, Crucible, Prompt Airlines, Proving Grounds.
-- Modelos locales (Ollama) en la interfaz aislada.
+## Qué NO va aquí
 
-**Prohibido:** atacar APIs, tenants o modelos de terceros sin Rules of Engagement por escrito.
+- Pesos de modelos (`.gguf`, `.safetensors`, `.pt`, `.bin`).
+- Capturas de red, volcados de memoria, samples de malware.
+- Secretos, tokens, `.env`, claves API, credenciales.
+- Prompts o payloads que funcionen como receta ofensiva contra sistemas ajenos.
+- Datos personales o datasets con PII.
 
-## Qué no se commitea
+## Dónde viven los labs
 
-- Tokens, API keys, cookies, hashes crackeables de sistemas reales.
-- Modelos y datasets pesados.
-- Pcaps, memory dumps, samples.
-- Configuraciones que expongan Ollama / vLLM / Triton a `0.0.0.0`.
+- VM local aislada (Ubuntu, red host-only, snapshot).
+- Ollama en esa VM.
+- Plataformas autorizadas: Lakera Agent Breaker, Crucible, Prompt Airlines, PortSwigger, TryHackMe.
+- Nunca contra APIs comerciales sin reglas de enfrentamiento (RoE) escritas.
 
-## Lab de Ollama (mínimo aceptable)
+## Si encuentras un secreto en el historial
 
-1. Red host-only o interfaz dedicada.
-2. `ufw default deny incoming` (o nftables equivalente) + SSH solo desde el host.
-3. Verificar con `ss -tulpn` que el servicio no escucha fuera de la red aislada.
-4. Unidad systemd documentada (`systemctl cat/status`, `journalctl -u ollama -xe`).
-
-## Writeups
-
-Describir mecanismo, evidencia y mitigación. No publicar exploits listos para usar contra servicios ajenos.
+1. Revócalo de inmediato en el proveedor.
+2. Purgar del historial con `git filter-repo` o BFG.
+3. Forzar push solo si el repo es privado y no hay forks.
