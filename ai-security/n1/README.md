@@ -22,4 +22,4 @@ Chatbot Ollama + STRIDE + reporte garak. Writeup en esta carpeta.
 - [ ] El DFD marca las fronteras de confianza.
 - [ ] Explicas 3 resultados de garak e indicas cuál podría ser falso positivo.
 
-Writeups: copiar `templates/writeup-ai.md`.
+Entregas: `templates/nota-practica.md` para N1.0–N1.2 y `templates/writeup-ai.md` para N1.3 y el proyecto. Una carpeta por lab: `<subcarpeta>/<YYYY-MM-DD>-<nombre-corto>/README.md`.

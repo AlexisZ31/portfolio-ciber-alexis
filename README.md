@@ -42,7 +42,7 @@ N5 (especialidad) y N6 (experto) quedan fuera del núcleo; ver [RUTA.md](RUTA.md
 | `ai-security/n4/` | Adversarial ML, NIST / ISO / EU AI Act, privacidad y protección de datos |
 | `ai-security/n7/` | MCP avanzado, forense de modelos, AIBOM / AgentRiskBOM |
 | `ai-security/capstone/` | Proyecto integrador y piezas del portafolio |
-| `templates/` | Plantilla de writeup |
+| `templates/` | Plantillas: nota de práctica y writeup |
 
 ## Portafolio mínimo público
 
@@ -56,13 +56,28 @@ Cada pieza: threat model → evidencia → mitigación → retest.
 
 ## Cómo documentar un lab
 
-Copia [templates/writeup-ai.md](templates/writeup-ai.md) y nómbralo así:
+Una carpeta por lab dentro de su nivel:
 
 ```text
-ai-security/<nivel>/<tema>/YYYY-MM-DD-<slug>.md
+ai-security/<nivel>/<YYYY-MM-DD>-<nombre-corto>/
+├── README.md    ← la entrega (GitHub la muestra al abrir la carpeta)
+├── capturas/    ← imágenes .png con lo privado tapado
+└── codigo/      ← scripts propios (.py, .sh, .ps1, Dockerfile)
 ```
 
-Ejemplo: `ai-security/n2/owasp-llm01/2027-06-01-prompt-injection-ollama.md`
+Ejemplos:
+
+- `ai-security/n1/n1.0-sistemas/2027-01-15-linux-permisos/README.md`
+- `ai-security/n2/2027-06-01-inyeccion-indirecta-rag/README.md`
+
+Dos plantillas:
+
+| Plantilla | Cuándo |
+|---|---|
+| [templates/nota-practica.md](templates/nota-practica.md) | Aprender una herramienta o un tema (casi todo N0, N1.0, N1.1, N1.2) |
+| [templates/writeup-ai.md](templates/writeup-ai.md) | El lab rompe o protege algo (desde N1.3 y en N2, N3, N4, N7) |
+
+Los proyectos de cada nivel van en `ai-security/<nivel>/proyecto-<nivel>/`. La guía paso a paso de cada lab está en los desplegables 🧪 de la página de Notion.
 
 ## Stack permanente (referencia)
 
