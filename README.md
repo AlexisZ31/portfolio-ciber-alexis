@@ -1,74 +1,78 @@
 # Portafolio — Ingeniería de Seguridad de IA
 
-Evidencia de labs, writeups y artefactos de la ruta **RUTA AI SECURITY & SAFETY** (Notion v3.4, octubre 2026).
+Evidencia de labs, writeups y artefactos de la ruta **RUTA AI SECURITY SAFETY v3.5** (2 diciembre 2026).
 
-> **Fuente de verdad:** página Notion *RUTA AI SECURITY & SAFETY*.
+> **Fuente de verdad:** página de Notion *RUTA AI SECURITY SAFETY v3.5* (enlaces, detalle y horas).
 > Este repositorio **no sustituye** esa página: guarda writeups, código de lab y evidencias.
-> **Ritmo:** 6–10 h/semana. **Núcleo:** 730–890 h / 24–26 meses. Con N7: 810–1000 h.
+> **Ritmo:** 6–10 h/semana. **Núcleo:** 815–985 h (≈23–28 meses a 8 h/semana).
+> **Desde cero (N0 + núcleo):** 945–1175 h. **Extensión N7:** +80–110 h.
 
 ## Reglas operativas
 
 1. Recurso → lab → writeup (`mecanismo + evidencia + mitigación + OWASP/ATLAS`).
 2. Un ítem no está listo solo porque se leyó el recurso.
 3. **Gate de evidencia:** explicar → reproducir → detectar → mitigar → retestear.
-4. Labs **solo** en infra propia o autorizada (Ollama, Lakera Agent Breaker, Crucible, Prompt Airlines, PortSwigger, THM). Nunca contra APIs de terceros sin RoE.
-5. Snapshot de VM + red host-only. Ollama y probes viven ahí. Ver [SECURITY.md](SECURITY.md).
-6. **Protocolo de evaluación obligatorio** antes de cualquier bench de jailbreak (N3.0). Sin esa página, el bench no cuenta como evidencia.
+4. Labs **solo** en infra propia o en plataformas hechas para atacarlas (Ollama local, Lakera Agent Breaker, Prompt Airlines, HackAPrompt, FinBot CTF, AI Red Teaming Playground Labs). Nunca contra APIs de terceros sin RoE. Ver [SECURITY.md](SECURITY.md).
+5. Snapshot de VM + red host-only. Ollama y los probes viven ahí.
+6. **Protocolo de evaluación (N3.0)** obligatorio antes de cualquier bench. Todo porcentaje va con número de intentos e intervalo de confianza.
 
-## Mapa del núcleo (24–26 meses)
+## Mapa de la ruta
 
-| Bloque | Horas | Cuándo | Carpeta |
+| Bloque | Horas | Meses (a 8 h/sem) | Carpeta |
 |---|---|---|---|
-| N1.0 Sistemas + lenguajes | 80–120 h | Meses 1–4 (paralelo) | `10-n1-fundamentos/n1.0-sistemas/` |
-| N1 Fundamentos IA | 130–150 h | Meses 1–5 | `10-n1-fundamentos/` |
-| N2 LLM apps + OWASP 2026 + Agentic + sandbox | 170–190 h | Meses 6–11 | `11-n2-llm-apps/` |
-| N3 AI Red Team, safety, MLSecOps, datasets, inferencia | 160–180 h | Meses 12–17 | `12-n3-ai-redteam/` |
-| N4 AML + normas + privacidad | 110–130 h | Meses 18–21 | `13-n4-aml-gobernanza/` |
-| Capstone + portafolio | 40–60 h | Meses 22–24 | `15-capstone/` |
-| **N7 extensión** (MCP / forense agentic / BOM) | +80–110 h | Tras N2, paralelo a N3–N4 | `14-n7-extension/` |
+| N0 Punto de partida (solo desde cero) | 130–190 | 4–6 meses previos | [`ai-security/n0/`](ai-security/n0/) |
+| N1.0 Sistemas + lenguajes | 80–120 | 1–4 (paralelo a N1) | [`ai-security/n1/n1.0-sistemas/`](ai-security/n1/n1.0-sistemas/) |
+| N1 Fundamentos IA + ciber base | 170–200 | 1–8 | [`ai-security/n1/`](ai-security/n1/) |
+| N2 Apps LLM + Agentic + sandbox | 195–220 | 9–14 | [`ai-security/n2/`](ai-security/n2/) |
+| N3 Red team, eval, MLSecOps, inferencia, cloud, detección | 220–255 | 15–21 | [`ai-security/n3/`](ai-security/n3/) |
+| N4 AML + normas + privacidad | 110–130 | 22–24 | [`ai-security/n4/`](ai-security/n4/) |
+| Capstone + portafolio | 40–60 | 25–26 | [`ai-security/capstone/`](ai-security/capstone/) |
+| N7 extensión (MCP, forense, BOM agentic) | +80–110 | Tras N2.5 | [`ai-security/n7/`](ai-security/n7/) |
 
-N5/N6 (año 3+) quedan fuera del núcleo; no tienen carpeta activa.
-
-Detalle de bloques y stack: [RUTA.md](RUTA.md).
+N5 (especialidad) y N6 (experto) quedan fuera del núcleo; ver [RUTA.md](RUTA.md).
 
 ## Estructura del repo
 
-Solo existe la vía **AI Security & Safety**. Las carpetas `01`–`07` (ofensiva, malware, forense clásico, detección, informes, herramientas, certificaciones) se eliminaron por no pertenecer al núcleo de esta ruta.
-
 | Carpeta | Contenido |
 |---|---|
-| `10-n1-fundamentos/` | N1.0 Linux/Windows/C/Python + N1.1 ML + N1.2 ciber base |
-| `11-n2-llm-apps/` | Apps LLM, OWASP GenAI 2026, agentes, identidad de agentes, sandbox (gVisor/Firecracker) |
-| `12-n3-ai-redteam/` | Red team con método, protocolo de evaluación, safety, MLSecOps, datos, inferencia, cloud AI |
-| `13-n4-aml-gobernanza/` | Adversarial ML, ISO/NIST/EU AI Act, privacidad (DP) |
-| `14-n7-extension/` | MCP avanzado, forense de agentes, AgentRiskBOM / CycloneDX |
-| `15-capstone/` | Proyecto integrador y evidencias de portafolio |
-| `templates/` | Plantilla de writeup de la ruta AI |
+| `ai-security/n0/` | Redes, web, Python, Git y matemáticas mínimas (solo si empiezas de cero) |
+| `ai-security/n1/` | N1.0 sistemas y lenguajes · N1.1 IA/ML · N1.2 ciber base · N1.3 red/blue aplicado a IA |
+| `ai-security/n2/` | Apps LLM, OWASP LLM Top 10 2026, agentes y MCP, identidad de agentes, sandbox |
+| `ai-security/n3/` | Protocolo de evaluación, red team, evaluación de agentes, datos, inferencia, cloud, detección |
+| `ai-security/n4/` | Adversarial ML, NIST / ISO / EU AI Act, privacidad y protección de datos |
+| `ai-security/n7/` | MCP avanzado, forense de modelos, AIBOM / AgentRiskBOM |
+| `ai-security/capstone/` | Proyecto integrador y piezas del portafolio |
+| `templates/` | Plantilla de writeup |
 
-Labs de PortSwigger / Bandit / Git van en `10-n1-fundamentos/n1.2-ciber-base/`.
-Forense de agentes (no DFIR clásico de host) va en `14-n7-extension/`.
+## Portafolio mínimo público
+
+Cada pieza: threat model → evidencia → mitigación → retest.
+
+| Pieza | Tema | Estado |
+|---|---|---|
+| 1 | LLM security | Pendiente |
+| 2 | Agente / MCP + sandbox | Pendiente |
+| 3 | AML, privacidad o supply chain | Pendiente |
 
 ## Cómo documentar un lab
 
-Copia [templates/writeup-ai.md](templates/writeup-ai.md).
-
-Nombre sugerido:
+Copia [templates/writeup-ai.md](templates/writeup-ai.md) y nómbralo así:
 
 ```text
-<bloque>/<tema>/YYYY-MM-DD-<slug>.md
+ai-security/<nivel>/<tema>/YYYY-MM-DD-<slug>.md
 ```
 
-Ejemplo: `11-n2-llm-apps/owasp-llm01/2026-09-13-prompt-injection-ollama.md`
+Ejemplo: `ai-security/n2/owasp-llm01/2027-06-01-prompt-injection-ollama.md`
 
 ## Stack permanente (referencia)
 
-Python, C/C++, GDB, PowerShell 7, Sysinternals, NumPy, Ollama, garak, PyRIT, Promptfoo, llm-guard, NeMo Guardrails, ART, ATLAS, lm-evaluation-harness, Diffprivlib, Opacus, model-signing (Sigstore), CycloneDX AI/ML-BOM, gVisor (`runsc`), Firecracker, Cleanlab, Data Provenance Initiative, vLLM, Triton Inference Server.
+Python, C/C++ (C++ optativo), GDB, PowerShell 7, Sysinternals, NumPy, PyTorch, Docker, Ollama, garak, PyRIT (`microsoft/PyRIT`), Promptfoo, Inspect, AgentDojo, LlamaFirewall, NeMo Guardrails, Presidio, detect-secrets, ART, ATLAS, lm-evaluation-harness, Diffprivlib, Opacus, model-signing (Sigstore), safetensors, CycloneDX AI/ML-BOM, gVisor (`runsc`), Firecracker, MCP Inspector, Snyk Agent Scan, OpenTelemetry GenAI, Cleanlab, Data Provenance Initiative, vLLM, Triton Inference Server.
 
-Enlaces canónicos 2026 en [RUTA.md](RUTA.md).
+Fuera de uso desde v3.5: `llm-guard` (archivado el 9 jul 2026), `Azure/PyRIT` (archivado; usar `microsoft/PyRIT`), `mcp-scan` (ahora Snyk Agent Scan) y Crucible (sin registros nuevos).
 
 ## Estado
 
-En construcción. Checklists por bloque dentro de cada `README`.
+En construcción. Todavía no hay writeups publicados. Las checklists están en el `README` de cada nivel.
 
 ## Contacto
 
